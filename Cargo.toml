@@ -1,0 +1,21 @@
+[package]
+name = "easy-stt"
+version = "0.1.0"
+edition = "2024"
+description = "Korean real-time speech-to-text CLI powered by whisper.cpp"
+license = "MIT"
+repository = "https://github.com/egoavara/easy-stt"
+
+[dependencies]
+whisper-rs = "0.16"
+cpal = "0.15"
+voice_activity_detector = "0.2"
+clap = { version = "4", features = ["derive"] }
+reqwest = { version = "0.12", features = ["blocking"] }
+indicatif = "0.17"
+dirs = "6"
+anyhow = "1"
+ctrlc = "3.4"
+
+[features]
+cuda = ["whisper-rs/cuda"]
